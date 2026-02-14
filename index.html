@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizes</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="quizeContainer" id="quiz">
+        <h1>Quize</h1>
+        <div class="progress">
+    <div class="progress-bar" id="progress-bar"></div>
+</div>
+
+        <h3>Questions Here</h3>
+        <ul>
+            <li>
+                <input type="radio" id="a" class="answer"/>
+                <label id="option1" for="a"></label>
+            </li>
+            <li>
+                <input type="radio" id="b" class="answer"/>
+                <label id="option2" for="b"></label>
+            </li>
+            <li>
+                <input type="radio" id="c" class="answer"/>
+                <label id="option3" for="c"></label>
+            </li>
+            <li>
+                <input type="radio" id="d" class="answer"/>
+                <label id="option4" for="d"></label>
+            </li>
+        </ul>
+        <div class="btn">
+            <button id="btn-prev">Previous</button>
+            <button id="btn-next" disabled>Next</button>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
